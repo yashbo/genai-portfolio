@@ -1,0 +1,72 @@
+{
+  "name": "Yashwardhan",
+  "headline": "Full-stack developer building with web and GenAI",
+  "location": "",
+  "summary": "TODO: replace with a 2-3 sentence summary from the resume / LinkedIn About section.",
+  "links": {
+    "github": "https://github.com/yashbo",
+    "linkedin": "",
+    "email": "",
+    "resume": ""
+  },
+  "education": [
+    {
+      "school": "TODO",
+      "degree": "TODO",
+      "period": "",
+      "details": ""
+    }
+  ],
+  "experience": [
+    {
+      "company": "TODO",
+      "role": "TODO",
+      "period": "",
+      "highlights": []
+    }
+  ],
+  "skills": {
+    "Languages": ["JavaScript", "Python", "C++", "HTML", "CSS"],
+    "Web": ["React", "Node.js", "Express", "MongoDB", "Socket.io"],
+    "GenAI": ["LLM apps", "Prompt engineering", "RAG"],
+    "Tools": ["Git", "GitHub", "Netlify"]
+  },
+  "projects": [
+    {
+      "name": "Generic Entry Radar",
+      "repo": "https://github.com/yashbo/generic-entry-radar",
+      "summary": "Estimates when generic drugs can enter the market from FDA Orange Book patent and exclusivity data, with a 2010-2022 backtest.",
+      "tags": ["Python", "Data", "Pharma"],
+      "featured": true
+    },
+    {
+      "name": "MERN Chat",
+      "repo": "https://github.com/yashbo/MERN-CHAT",
+      "summary": "Real-time chat application built on MongoDB, Express, React and Node.",
+      "tags": ["MERN", "WebSockets"],
+      "featured": true
+    },
+    {
+      "name": "Book List",
+      "repo": "https://github.com/yashbo/Book-list-main",
+      "summary": "Full-stack book tracking app with a separate React frontend.",
+      "tags": ["JavaScript", "REST"],
+      "featured": false
+    },
+    {
+      "name": "NeetCode Submissions",
+      "repo": "https://github.com/yashbo/neetcode-submissions",
+      "summary": "Data structures and algorithms practice solutions.",
+      "tags": ["C++", "DSA"],
+      "featured": false
+    },
+    {
+      "name": "Weather Forecast",
+      "repo": "https://github.com/yashbo/Weather-Forcast",
+      "summary": "Weather lookup app consuming a public weather API.",
+      "tags": ["JavaScript", "API"],
+      "featured": false
+    }
+  ],
+  "achievements": []
+}
