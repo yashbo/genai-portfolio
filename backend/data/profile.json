@@ -87,7 +87,8 @@
         "sqlglot",
         "Evals"
       ],
-      "featured": true
+      "featured": true,
+      "demo": "https://pharma-sql-agent.onrender.com"
     },
     {
       "name": "Generic Entry Radar",

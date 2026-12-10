@@ -1,3 +1,4 @@
+import logging
 import os
 from pathlib import Path
 
@@ -55,15 +56,18 @@ async def chat(req: ChatRequest) -> StreamingResponse:
     messages = [m.model_dump() for m in req.messages]
 
     async def body():
+        if not os.getenv("ANTHROPIC_API_KEY"):
+            yield "The assistant is not configured yet (missing API key)."
+            return
         try:
             async for chunk in stream_answer(messages):
                 yield chunk
-        except (anthropic.AuthenticationError, TypeError):
-            # TypeError: the SDK found no credentials at all
-            yield "The assistant is not configured yet (missing API key)."
+        except anthropic.AuthenticationError:
+            yield "The assistant's API key was rejected."
         except anthropic.RateLimitError:
             yield "The assistant is busy right now. Please try again in a minute."
-        except anthropic.APIError:
+        except Exception:
+            logging.getLogger("portfolio").exception("chat failed")
             yield "Something went wrong reaching the assistant. Please try again."
 
     return StreamingResponse(body(), media_type="text/plain; charset=utf-8")
