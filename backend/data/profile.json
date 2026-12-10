@@ -76,6 +76,20 @@
   },
   "projects": [
     {
+      "name": "Pharma SQL Agent",
+      "repo": "https://github.com/yashbo/pharma-sql-agent",
+      "summary": "Text-to-SQL GenAI agent that answers plain-English questions over FDA Orange Book and Medicare Part D data (5 tables, 120k+ rows). Claude plans the query with structured outputs. sqlglot and a read-only SQLite authorizer block unsafe SQL, failed queries get one automatic repair, and the answer is written only from the returned rows, with the SQL shown. Includes an execution-accuracy eval set, rate limiting and CI.",
+      "tags": [
+        "GenAI",
+        "Text-to-SQL",
+        "Claude",
+        "FastAPI",
+        "sqlglot",
+        "Evals"
+      ],
+      "featured": true
+    },
+    {
       "name": "Generic Entry Radar",
       "repo": "https://github.com/yashbo/generic-entry-radar",
       "demo": "https://generic-entry-radar.streamlit.app",
