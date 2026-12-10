@@ -93,16 +93,14 @@
     {
       "name": "Real-Time Chat App (MERN)",
       "repo": "https://github.com/yashbo/MERN-CHAT",
-      "summary": "Full-stack real-time messaging app with React, Tailwind CSS, Node.js/Express and MongoDB. Live messaging and online presence over WebSockets, file sharing, and secure auth with JWT, bcrypt password hashing and cookie-based sessions. Deployed as a single service that serves the API, the WebSocket server and the React client.",
+      "summary": "Full-stack real-time messaging app with React, Tailwind CSS, Node.js/Express and MongoDB. Live messaging and online presence over WebSockets, file sharing, and secure auth with JWT, bcrypt password hashing and cookie-based sessions.",
       "tags": [
         "MERN",
         "WebSockets",
         "JWT",
-        "Tailwind",
-        "Render"
+        "Tailwind"
       ],
-      "featured": true,
-      "demo": "https://yashwardhan-mern-chat.onrender.com"
+      "featured": true
     },
     {
       "name": "Sales Data Analysis",
