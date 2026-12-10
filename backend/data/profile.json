@@ -34,10 +34,45 @@
     }
   ],
   "skills": {
-    "GenAI": ["Agentic AI", "AI agents", "Google ADK", "LangChain", "Text-to-SQL", "Prompt engineering", "Prompt evaluation", "LLM guardrails", "Ollama"],
-    "ML & Data": ["Machine learning", "scikit-learn", "pandas", "A/B testing", "SQL", "Power BI", "Streamlit"],
-    "Web": ["React", "Tailwind CSS", "FastAPI", "Node.js", "Express", "MongoDB", "Socket.IO", "JWT auth"],
-    "Languages & Tools": ["Python", "JavaScript", "C++", "Docker", "AWS", "Git", "GitHub Actions"]
+    "GenAI": [
+      "Agentic AI",
+      "AI agents",
+      "Google ADK",
+      "LangChain",
+      "Text-to-SQL",
+      "Prompt engineering",
+      "Prompt evaluation",
+      "LLM guardrails",
+      "Ollama"
+    ],
+    "ML & Data": [
+      "Machine learning",
+      "scikit-learn",
+      "pandas",
+      "A/B testing",
+      "SQL",
+      "Power BI",
+      "Streamlit"
+    ],
+    "Web": [
+      "React",
+      "Tailwind CSS",
+      "FastAPI",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Socket.IO",
+      "JWT auth"
+    ],
+    "Languages & Tools": [
+      "Python",
+      "JavaScript",
+      "C++",
+      "Docker",
+      "AWS",
+      "Git",
+      "GitHub Actions"
+    ]
   },
   "projects": [
     {
@@ -45,35 +80,49 @@
       "repo": "https://github.com/yashbo/generic-entry-radar",
       "demo": "https://generic-entry-radar.streamlit.app",
       "summary": "Forecasts when generic drugs can enter the market for every NDA drug in the FDA Orange Book. Backtested on 7 editions (2010–2022) with a median timing error between −1.3 and +0.1 years. A logistic-regression model predicts whether a generic arrives at all (AUC 0.87 in cross-validation, 0.80 on a temporal holdout). A local LLM explainer is fact-checked by a guardrail that rejects any date or patent number not in the source data. Served through a FastAPI REST API and a Streamlit dashboard, with Docker and CI.",
-      "tags": ["Python", "ML", "LLM guardrails", "FastAPI", "Streamlit", "Docker"],
+      "tags": [
+        "Python",
+        "ML",
+        "LLM guardrails",
+        "FastAPI",
+        "Streamlit",
+        "Docker"
+      ],
       "featured": true
     },
     {
       "name": "Real-Time Chat App (MERN)",
       "repo": "https://github.com/yashbo/MERN-CHAT",
-      "summary": "Full-stack real-time messaging app with React, Tailwind CSS, Node.js/Express and MongoDB. Live messaging over Socket.IO, and secure auth with JWT, bcrypt password hashing and cookie-based sessions.",
-      "tags": ["MERN", "Socket.IO", "JWT", "Tailwind"],
-      "featured": true
+      "summary": "Full-stack real-time messaging app with React, Tailwind CSS, Node.js/Express and MongoDB. Live messaging and online presence over WebSockets, file sharing, and secure auth with JWT, bcrypt password hashing and cookie-based sessions. Deployed as a single service that serves the API, the WebSocket server and the React client.",
+      "tags": [
+        "MERN",
+        "WebSockets",
+        "JWT",
+        "Tailwind",
+        "Render"
+      ],
+      "featured": true,
+      "demo": "https://yashwardhan-mern-chat.onrender.com"
     },
     {
       "name": "Sales Data Analysis",
       "repo": "https://github.com/yashbo/Sales-project",
       "summary": "SQL analysis of sales transactions by market, product and period, with a Power BI dashboard for revenue, profit and performance insights.",
-      "tags": ["SQL", "Power BI", "Analytics"],
-      "featured": false
-    },
-    {
-      "name": "Book List",
-      "repo": "https://github.com/yashbo/Book-list-main",
-      "summary": "Full-stack book tracking app with a separate React frontend.",
-      "tags": ["JavaScript", "REST"],
+      "tags": [
+        "SQL",
+        "Power BI",
+        "Analytics"
+      ],
       "featured": false
     },
     {
       "name": "NeetCode Submissions",
       "repo": "https://github.com/yashbo/neetcode-submissions",
       "summary": "Data structures and algorithms practice solutions.",
-      "tags": ["C++", "DSA"],
+      "tags": [
+        "C++",
+        "DSA"
+      ],
       "featured": false
     }
   ],
