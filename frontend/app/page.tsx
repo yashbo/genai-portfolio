@@ -3,16 +3,8 @@ import ProjectCard from "@/components/ProjectCard";
 import Section from "@/components/Section";
 import { getProfile } from "@/lib/api";
 
-export default async function Home() {
-  const profile = await getProfile();
-
-  if (!profile) {
-    return (
-      <main className="mx-auto max-w-3xl px-6 py-24 text-zinc-400">
-        Couldn&apos;t load the portfolio content. Is the backend running at NEXT_PUBLIC_API_URL?
-      </main>
-    );
-  }
+export default function Home() {
+  const profile = getProfile();
 
   const featured = profile.projects.filter((p) => p.featured);
   const others = profile.projects.filter((p) => !p.featured);

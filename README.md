@@ -46,7 +46,14 @@ Everything on the page and everything the assistant knows comes from `backend/da
 
 `/api/chat` sends the visitor's conversation to Claude with the profile JSON in the system prompt (prompt-cached, so repeat questions are cheap), at low effort for fast replies, and streams the answer back as plain text. It is told to answer only from the profile and not to invent facts.
 
-## Deploying
+## Deploying (one free Render service)
 
-- Frontend: Vercel (set `NEXT_PUBLIC_API_URL`).
-- Backend: Render, Railway or Fly.io (set `ANTHROPIC_API_KEY` and `ALLOWED_ORIGINS` to the frontend URL).
+The `Dockerfile` builds the Next.js site as static files and serves it from FastAPI, so the site and API share one URL and need no CORS setup.
+
+1. Sign in at [render.com](https://render.com) with GitHub and give Render access to this repo.
+2. Open https://render.com/deploy?repo=https://github.com/yashbo/genai-portfolio (or **New > Blueprint** and pick this repo). Render reads `render.yaml`.
+3. Paste your `ANTHROPIC_API_KEY` when asked, then **Deploy**.
+
+Every push to `main` redeploys. The free plan sleeps after 15 minutes idle, so the first visit after that takes about a minute.
+
+Local dev: run `uvicorn` on :8000 and `npm run dev` on :3000 with `NEXT_PUBLIC_API_URL=http://localhost:8000`.

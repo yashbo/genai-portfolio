@@ -1,9 +1,11 @@
 import os
+from pathlib import Path
 
 import anthropic
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from .chat import stream_answer
@@ -65,3 +67,9 @@ async def chat(req: ChatRequest) -> StreamingResponse:
             yield "Something went wrong reaching the assistant. Please try again."
 
     return StreamingResponse(body(), media_type="text/plain; charset=utf-8")
+
+
+# Serve the built Next.js site (frontend/out) when it exists. Mounted last so /api/* wins.
+STATIC_DIR = Path(os.getenv("STATIC_DIR", Path(__file__).resolve().parents[2] / "frontend" / "out"))
+if STATIC_DIR.is_dir():
+    app.mount("/", StaticFiles(directory=STATIC_DIR, html=True), name="site")

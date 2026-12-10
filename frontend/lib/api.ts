@@ -1,4 +1,8 @@
-export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+import profileData from "../../backend/data/profile.json";
+
+// Empty in production: the site and the API share one origin.
+// For local dev against `uvicorn` on another port, set NEXT_PUBLIC_API_URL.
+export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "";
 
 export type Project = {
   name: string;
@@ -25,11 +29,7 @@ export type Profile = {
   achievements: string[];
 };
 
-export async function getProfile(): Promise<Profile | null> {
-  try {
-    const res = await fetch(`${API_URL}/api/profile`, { next: { revalidate: 300 } });
-    return res.ok ? res.json() : null;
-  } catch {
-    return null;
-  }
+// Read at build time from the same file the AI assistant uses.
+export function getProfile(): Profile {
+  return profileData as Profile;
 }
